@@ -78,7 +78,7 @@ Atualizar dados do produto: ferramenta de atualização dos registros.
 
 Delete registro: ferramenta de exclusão.
 
-7. Como testar
+6. Como testar
 
 O agente pode ser acessado por meio da URL pública do Chat Trigger do n8n.
 
@@ -98,13 +98,13 @@ Exclua um produto cadastrado.
 
 Nas operações de atualização, o agente deve identificar corretamente o registro. Nas operações de exclusão, deve solicitar confirmação antes de executar a ação.
 
-8. Arquivos do projeto
+7. Arquivos do projeto
 
 workflow-n8n.json: arquivo exportado contendo a estrutura do workflow desenvolvido no n8n.
 
 README.md: documentação do projeto.
 
-9. Considerações finais
+8. Considerações finais
 
 O projeto foi desenvolvido como atividade prática de aprofundamento em agentes de Inteligência Artificial, com foco na integração entre modelos de linguagem, automação de processos e bancos de dados.
 
